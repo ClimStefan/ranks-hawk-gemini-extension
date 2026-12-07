@@ -1,0 +1,10 @@
+{
+  "name": "ranks-hawk",
+  "version": "1.0.0",
+  "description": "Find keyword opportunities from your competitors' rankings. Competitor SEO intelligence via Ranks Hawk: weekly digests, content briefs, backlink prospecting, content decay audits, and competitor deep-dives, backed by 15 read-only tools scoped to your own account.",
+  "mcpServers": {
+    "ranks-hawk": {
+      "httpUrl": "https://www.rankshawk.com/api/mcp"
+    }
+  }
+}
